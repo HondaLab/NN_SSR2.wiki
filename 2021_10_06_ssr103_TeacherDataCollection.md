@@ -13,9 +13,13 @@ https://muroranit-my.sharepoint.com/:f:/g/personal/20043068_mmm_muroran-it_ac_jp
 Adam:Epoch=5000,Alpha=0.001,Beta1=0.9,Beta2=0.999,Eps=1e-08,Eta=0.3,Weight_Decay_Rate=0
 ## 学習結果
 ### 　anticlockwise
+Left motor output:
 [TrainWeight_LeftOutput.pdf](https://github.com/HondaLab/NN_SSR2/files/7293343/TrainWeight_LeftOutput.pdf)
+right motor output:
 [TrainWeight_rightOutput.pdf](https://github.com/HondaLab/NN_SSR2/files/7293346/TrainWeight_rightOutput.pdf)
 ### 　clockwise
+Left motor output:
 [TrainWeight_LeftOutput.pdf](https://github.com/HondaLab/NN_SSR2/files/7293354/TrainWeight_LeftOutput.pdf)
+right motor output:
 [TrainWeight_rightOutput.pdf](https://github.com/HondaLab/NN_SSR2/files/7293355/TrainWeight_rightOutput.pdf)
 
