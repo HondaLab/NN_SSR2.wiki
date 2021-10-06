@@ -9,7 +9,7 @@ https://muroranit-my.sharepoint.com/:f:/g/personal/20043068_mmm_muroran-it_ac_jp
 https://muroranit-my.sharepoint.com/:f:/g/personal/20043068_mmm_muroran-it_ac_jp/EpKupNhhRP9ImnWeW7Am_G8B-hQfrtKtcxKJsstG2n_14Q?e=lDjxfM
 # ニューラルネットワークで学習
 ## parameter
- one middle layer and 1000 neuron
+ one middle layer and 1000 neuron.   
 Adam:Epoch=5000,Alpha=0.001,Beta1=0.9,Beta2=0.999,Eps=1e-08,Eta=0.3,Weight_Decay_Rate=0
 ## 学習結果
 ### 　anticlockwise
