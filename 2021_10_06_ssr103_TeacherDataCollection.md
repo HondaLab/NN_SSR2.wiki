@@ -22,7 +22,3 @@ Left motor output:
 [TrainWeight_LeftOutput.pdf](https://github.com/HondaLab/NN_SSR2/files/7293354/TrainWeight_LeftOutput.pdf)
 right motor output:
 [TrainWeight_rightOutput.pdf](https://github.com/HondaLab/NN_SSR2/files/7293355/TrainWeight_rightOutput.pdf)
-
-# ddd
-![TrainWeight_LeftOutput](https://user-images.githubusercontent.com/67769865/136196237-5067ecd3-1446-4a74-ab0e-d72b2d93366f.png)
-
